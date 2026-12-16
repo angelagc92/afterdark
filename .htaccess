@@ -1,0 +1,16 @@
+# Qué archivo se sirve al abrir una carpeta
+DirectoryIndex index.php
+
+# No enseñar la lista de archivos de una carpeta
+Options -Indexes
+
+# Ficheros que nunca deben abrirse desde el navegador:
+# los que empiezan por punto (.env, .gitignore...) y algunas extensiones
+<FilesMatch "(^\.|\.(env|sql|md|log|ini|bak|example)$)">
+    Require all denied
+</FilesMatch>
+
+# Páginas de error propias
+ErrorDocument 403 /practiques/backend/Afterdark/index.php?page=error&code=403
+ErrorDocument 404 /practiques/backend/Afterdark/index.php?page=error&code=404
+ErrorDocument 500 /practiques/backend/Afterdark/index.php?page=error&code=500

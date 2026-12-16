@@ -21,7 +21,7 @@ document.querySelectorAll("[data-toggle-password]").forEach((button) => {
 
         const isHidden = input.type === "password";
         input.type = isHidden ? "text" : "password";
-        icon.src = isHidden ? "../assets/icons/eye-closed.svg" : "../assets/icons/eye.svg";
+        icon.src = isHidden ? "public/assets/icons/eye-closed.svg" : "public/assets/icons/eye.svg";
         button.setAttribute(
             "aria-label",
             isHidden ? "Ocultar contraseña" : "Mostrar contraseña"

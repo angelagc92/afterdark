@@ -82,3 +82,25 @@ html::-webkit-scrollbar {
 .skip-link:focus {
     top: 10px;
 }
+
+/* Tema oscuro para controles nativos del navegador */
+:root {
+    color-scheme: dark;
+}
+
+/* Evitar el fondo blanco/azulado del autocompletado en campos sobre fondo oscuro.
+   El inset shadow simula el fondo violeta del contenedor y fija el color del texto. */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+    -webkit-text-fill-color: #F4EFFA;
+    caret-color: #F4EFFA;
+    -webkit-box-shadow: 0 0 0 1000px #7151A9 inset;
+    transition: background-color 999999s ease-in-out 0s;
+}
